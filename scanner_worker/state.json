@@ -311,6 +311,14 @@
     "symbol": "SENTUSDT",
     "tf": "4h"
   },
+  "SNDKBUSDT_4h_long__C5B-N_RELAXED": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-11-29T22:38:58.483069+00:00",
+    "symbol": "SNDKBUSDT",
+    "tf": "4h"
+  },
   "SOXSBUSDT_1d_long__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "long",
@@ -430,13 +438,5 @@
     "sent_at": "2026-11-26T00:13:16.730487+00:00",
     "symbol": "YGGUSDT",
     "tf": "1d"
-  },
-  "\u725b\u6765USDT_4h_long__C6A-N_STRICT": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "STRICT",
-    "sent_at": "2026-11-22T16:12:04.229392+00:00",
-    "symbol": "\u725b\u6765USDT",
-    "tf": "4h"
   }
 }

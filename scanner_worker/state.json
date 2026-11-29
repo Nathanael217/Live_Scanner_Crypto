@@ -103,6 +103,22 @@
     "symbol": "BANKUSDT",
     "tf": "1d"
   },
+  "BLURUSDT_4h_short__C5B-A_LOOSE": {
+    "combo": "C5B-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-11-29T13:14:14.517912+00:00",
+    "symbol": "BLURUSDT",
+    "tf": "4h"
+  },
+  "BLURUSDT_4h_short__C5B-N_LOOSE": {
+    "combo": "C5B-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-11-29T13:14:15.119061+00:00",
+    "symbol": "BLURUSDT",
+    "tf": "4h"
+  },
   "BMNRBUSDT_1d_short__C5B-A_LOOSE": {
     "combo": "C5B-A",
     "dir": "short",
@@ -143,6 +159,14 @@
     "symbol": "DRAMBUSDT",
     "tf": "1d"
   },
+  "HEIUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-11-29T13:14:13.917064+00:00",
+    "symbol": "HEIUSDT",
+    "tf": "4h"
+  },
   "HMSTRUSDT_4h_short__CT4_STRICT": {
     "combo": "CT4",
     "dir": "short",
@@ -165,6 +189,22 @@
     "level": "RELAXED",
     "sent_at": "2026-11-23T00:46:26.220017+00:00",
     "symbol": "KERNELUSDT",
+    "tf": "4h"
+  },
+  "METUSDT_4h_short__C5B-A_RELAXED": {
+    "combo": "C5B-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-11-29T13:14:15.873655+00:00",
+    "symbol": "METUSDT",
+    "tf": "4h"
+  },
+  "METUSDT_4h_short__C5B-N_RELAXED": {
+    "combo": "C5B-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-11-29T13:14:16.586410+00:00",
+    "symbol": "METUSDT",
     "tf": "4h"
   },
   "METUSDT_4h_short__C6A-A_LOOSE": {
@@ -326,6 +366,22 @@
     "sent_at": "2026-11-28T00:00:44.369410+00:00",
     "symbol": "WALUSDT",
     "tf": "1d"
+  },
+  "WINUSDT_4h_short__CT2_STRICT": {
+    "combo": "CT2",
+    "dir": "short",
+    "level": "STRICT",
+    "sent_at": "2026-11-29T13:14:17.202613+00:00",
+    "symbol": "WINUSDT",
+    "tf": "4h"
+  },
+  "WINUSDT_4h_short__CT3_RELAXED": {
+    "combo": "CT3",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-11-29T13:14:17.814881+00:00",
+    "symbol": "WINUSDT",
+    "tf": "4h"
   },
   "WLFIUSDT_1d_short__C5B-A_LOOSE": {
     "combo": "C5B-A",

@@ -119,6 +119,14 @@
     "symbol": "BLURUSDT",
     "tf": "4h"
   },
+  "BLURUSDT_4h_short__CT1_RELAXED": {
+    "combo": "CT1",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-11-30T07:59:07.545045+00:00",
+    "symbol": "BLURUSDT",
+    "tf": "4h"
+  },
   "BMNRBUSDT_1d_short__C5B-A_LOOSE": {
     "combo": "C5B-A",
     "dir": "short",
@@ -175,20 +183,12 @@
     "symbol": "HMSTRUSDT",
     "tf": "4h"
   },
-  "KERNELUSDT_4h_long__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-11-23T00:46:26.692852+00:00",
-    "symbol": "KERNELUSDT",
-    "tf": "4h"
-  },
-  "KERNELUSDT_4h_long__C6A-N_RELAXED": {
+  "MANTAUSDT_4h_long__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "long",
-    "level": "RELAXED",
-    "sent_at": "2026-11-23T00:46:26.220017+00:00",
-    "symbol": "KERNELUSDT",
+    "level": "LOOSE",
+    "sent_at": "2026-11-30T07:59:08.165369+00:00",
+    "symbol": "MANTAUSDT",
     "tf": "4h"
   },
   "METUSDT_4h_short__C5B-A_RELAXED": {

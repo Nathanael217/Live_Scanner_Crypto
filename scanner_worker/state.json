@@ -31,38 +31,6 @@
     "symbol": "AEROUSDT",
     "tf": "1d"
   },
-  "ALGOUSDT_4h_long__CT5_STRICT": {
-    "combo": "CT5",
-    "dir": "long",
-    "level": "STRICT",
-    "sent_at": "2026-11-23T14:27:31.807703+00:00",
-    "symbol": "ALGOUSDT",
-    "tf": "4h"
-  },
-  "ALGOUSDT_4h_long__CT6_LOOSE": {
-    "combo": "CT6",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-11-23T14:27:32.381951+00:00",
-    "symbol": "ALGOUSDT",
-    "tf": "4h"
-  },
-  "ALGOUSDT_4h_long__CT7_RELAXED": {
-    "combo": "CT7",
-    "dir": "long",
-    "level": "RELAXED",
-    "sent_at": "2026-11-23T14:27:32.939106+00:00",
-    "symbol": "ALGOUSDT",
-    "tf": "4h"
-  },
-  "ATOMUSDT_1d_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-11-24T02:52:40.520283+00:00",
-    "symbol": "ATOMUSDT",
-    "tf": "1d"
-  },
   "AUCTIONUSDT_1d_long__C5B-N_LOOSE": {
     "combo": "C5B-N",
     "dir": "long",
@@ -159,12 +127,20 @@
     "symbol": "BMNRBUSDT",
     "tf": "1d"
   },
-  "DRAMBUSDT_1d_long__C6A-N_RELAXED": {
+  "DEXEUSDT_1d_long__C5B-N_LOOSE": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-01T15:54:26.303809+00:00",
+    "symbol": "DEXEUSDT",
+    "tf": "1d"
+  },
+  "DEXEUSDT_1d_long__C6A-N_RELAXED": {
     "combo": "C6A-N",
     "dir": "long",
     "level": "RELAXED",
-    "sent_at": "2026-11-24T02:52:41.204878+00:00",
-    "symbol": "DRAMBUSDT",
+    "sent_at": "2026-12-01T15:54:25.658150+00:00",
+    "symbol": "DEXEUSDT",
     "tf": "1d"
   },
   "HEIUSDT_4h_long__C6A-N_LOOSE": {
@@ -173,14 +149,6 @@
     "level": "LOOSE",
     "sent_at": "2026-11-29T13:14:13.917064+00:00",
     "symbol": "HEIUSDT",
-    "tf": "4h"
-  },
-  "HMSTRUSDT_4h_short__CT4_STRICT": {
-    "combo": "CT4",
-    "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-11-24T14:45:53.864106+00:00",
-    "symbol": "HMSTRUSDT",
     "tf": "4h"
   },
   "MANTAUSDT_4h_long__C6A-N_LOOSE": {
@@ -309,6 +277,14 @@
     "level": "RELAXED",
     "sent_at": "2026-11-28T16:48:25.575039+00:00",
     "symbol": "SENTUSDT",
+    "tf": "4h"
+  },
+  "SKYUSDT_4h_long__C5B-N_STRICT": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-01T15:54:24.970600+00:00",
+    "symbol": "SKYUSDT",
     "tf": "4h"
   },
   "SNDKBUSDT_4h_long__C5B-N_RELAXED": {

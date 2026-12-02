@@ -1,36 +1,4 @@
 {
-  "AEROUSDT_1d_short__C5B-A_RELAXED": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-25T00:34:50.545371+00:00",
-    "symbol": "AEROUSDT",
-    "tf": "1d"
-  },
-  "AEROUSDT_1d_short__C5B-N_RELAXED": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-25T00:34:51.092026+00:00",
-    "symbol": "AEROUSDT",
-    "tf": "1d"
-  },
-  "AEROUSDT_1d_short__C6A-A_RELAXED": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-25T00:34:50.006337+00:00",
-    "symbol": "AEROUSDT",
-    "tf": "1d"
-  },
-  "AEROUSDT_1d_short__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-25T00:34:49.435036+00:00",
-    "symbol": "AEROUSDT",
-    "tf": "1d"
-  },
   "AUCTIONUSDT_1d_long__C5B-N_LOOSE": {
     "combo": "C5B-N",
     "dir": "long",
@@ -71,6 +39,14 @@
     "symbol": "BANKUSDT",
     "tf": "1d"
   },
+  "BFUSDUSDT_4h_long__CT6_STRICT": {
+    "combo": "CT6",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-02T13:48:04.064520+00:00",
+    "symbol": "BFUSDUSDT",
+    "tf": "4h"
+  },
   "BLURUSDT_4h_short__C5B-A_LOOSE": {
     "combo": "C5B-A",
     "dir": "short",
@@ -94,38 +70,6 @@
     "sent_at": "2026-11-30T07:59:07.545045+00:00",
     "symbol": "BLURUSDT",
     "tf": "4h"
-  },
-  "BMNRBUSDT_1d_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:52.691211+00:00",
-    "symbol": "BMNRBUSDT",
-    "tf": "1d"
-  },
-  "BMNRBUSDT_1d_short__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:53.302136+00:00",
-    "symbol": "BMNRBUSDT",
-    "tf": "1d"
-  },
-  "BMNRBUSDT_1d_short__C6A-A_STRICT": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-11-25T00:34:52.153288+00:00",
-    "symbol": "BMNRBUSDT",
-    "tf": "1d"
-  },
-  "BMNRBUSDT_1d_short__C6A-N_STRICT": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-11-25T00:34:51.615096+00:00",
-    "symbol": "BMNRBUSDT",
-    "tf": "1d"
   },
   "DEXEUSDT_1d_long__C5B-N_LOOSE": {
     "combo": "C5B-N",
@@ -207,38 +151,6 @@
     "symbol": "MINAUSDT",
     "tf": "1d"
   },
-  "MUBARAKUSDT_1d_short__C5B-A_RELAXED": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-25T00:34:48.356595+00:00",
-    "symbol": "MUBARAKUSDT",
-    "tf": "1d"
-  },
-  "MUBARAKUSDT_1d_short__C5B-N_RELAXED": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-25T00:34:48.876619+00:00",
-    "symbol": "MUBARAKUSDT",
-    "tf": "1d"
-  },
-  "NBISBUSDT_1d_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:47.295056+00:00",
-    "symbol": "NBISBUSDT",
-    "tf": "1d"
-  },
-  "NBISBUSDT_1d_short__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:47.836703+00:00",
-    "symbol": "NBISBUSDT",
-    "tf": "1d"
-  },
   "RIFUSDT_4h_short__CT1_RELAXED": {
     "combo": "CT1",
     "dir": "short",
@@ -261,6 +173,14 @@
     "level": "RELAXED",
     "sent_at": "2026-11-26T13:48:18.278453+00:00",
     "symbol": "SEIUSDT",
+    "tf": "4h"
+  },
+  "SENTUSDT_4h_long__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-02T13:48:03.396772+00:00",
+    "symbol": "SENTUSDT",
     "tf": "4h"
   },
   "SENTUSDT_4h_short__C5B-A_RELAXED": {
@@ -295,35 +215,11 @@
     "symbol": "SNDKBUSDT",
     "tf": "4h"
   },
-  "SOXSBUSDT_1d_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:44.583495+00:00",
-    "symbol": "SOXSBUSDT",
-    "tf": "1d"
-  },
   "SUPERUSDT_1d_long__C6A-N_STRICT": {
     "combo": "C6A-N",
     "dir": "long",
     "level": "STRICT",
     "sent_at": "2026-11-26T00:13:16.097215+00:00",
-    "symbol": "SUPERUSDT",
-    "tf": "1d"
-  },
-  "SUPERUSDT_1d_short__C6A-A_LOOSE": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:54.368654+00:00",
-    "symbol": "SUPERUSDT",
-    "tf": "1d"
-  },
-  "SUPERUSDT_1d_short__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:53.835706+00:00",
     "symbol": "SUPERUSDT",
     "tf": "1d"
   },
@@ -367,37 +263,13 @@
     "symbol": "WINUSDT",
     "tf": "4h"
   },
-  "WLFIUSDT_1d_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:46.238928+00:00",
-    "symbol": "WLFIUSDT",
-    "tf": "1d"
-  },
-  "WLFIUSDT_1d_short__C5B-N_LOOSE": {
+  "YBUSDT_4h_long__C5B-N_RELAXED": {
     "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:46.770556+00:00",
-    "symbol": "WLFIUSDT",
-    "tf": "1d"
-  },
-  "WLFIUSDT_1d_short__C6A-A_LOOSE": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:45.696785+00:00",
-    "symbol": "WLFIUSDT",
-    "tf": "1d"
-  },
-  "WLFIUSDT_1d_short__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-11-25T00:34:45.160066+00:00",
-    "symbol": "WLFIUSDT",
-    "tf": "1d"
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-02T13:48:04.698058+00:00",
+    "symbol": "YBUSDT",
+    "tf": "4h"
   },
   "YGGUSDT_1d_long__C5B-N_LOOSE": {
     "combo": "C5B-N",

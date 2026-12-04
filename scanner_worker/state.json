@@ -15,6 +15,22 @@
     "symbol": "AUCTIONUSDT",
     "tf": "1d"
   },
+  "AXLUSDT_4h_short__C6A-A_RELAXED": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-04T20:42:44.399423+00:00",
+    "symbol": "AXLUSDT",
+    "tf": "4h"
+  },
+  "AXLUSDT_4h_short__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-04T20:42:43.929746+00:00",
+    "symbol": "AXLUSDT",
+    "tf": "4h"
+  },
   "BABABUSDT_1d_long__C6A-N_RELAXED": {
     "combo": "C6A-N",
     "dir": "long",
@@ -109,6 +125,22 @@
     "level": "LOOSE",
     "sent_at": "2026-12-04T10:14:16.968861+00:00",
     "symbol": "EWYBUSDT",
+    "tf": "4h"
+  },
+  "FILUSDT_4h_short__C6A-A_RELAXED": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-04T20:42:43.447140+00:00",
+    "symbol": "FILUSDT",
+    "tf": "4h"
+  },
+  "FILUSDT_4h_short__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-04T20:42:42.958121+00:00",
+    "symbol": "FILUSDT",
     "tf": "4h"
   },
   "GASUSDT_4h_short__C6A-A_RELAXED": {
@@ -223,6 +255,22 @@
     "symbol": "MUUBUSDT",
     "tf": "4h"
   },
+  "NXPCUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-04T20:42:45.358704+00:00",
+    "symbol": "NXPCUSDT",
+    "tf": "4h"
+  },
+  "NXPCUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-04T20:42:44.879604+00:00",
+    "symbol": "NXPCUSDT",
+    "tf": "4h"
+  },
   "SENTUSDT_4h_long__C6A-N_RELAXED": {
     "combo": "C6A-N",
     "dir": "long",
@@ -261,6 +309,22 @@
     "level": "RELAXED",
     "sent_at": "2026-11-29T22:38:58.483069+00:00",
     "symbol": "SNDKBUSDT",
+    "tf": "4h"
+  },
+  "STOUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-04T20:42:46.330301+00:00",
+    "symbol": "STOUSDT",
+    "tf": "4h"
+  },
+  "STOUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-04T20:42:45.845009+00:00",
+    "symbol": "STOUSDT",
     "tf": "4h"
   },
   "SUNUSDT_1d_short__C6A-A_LOOSE": {

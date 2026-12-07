@@ -135,14 +135,6 @@
     "symbol": "BIOUSDT",
     "tf": "1d"
   },
-  "BLURUSDT_4h_short__CT1_RELAXED": {
-    "combo": "CT1",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-11-30T07:59:07.545045+00:00",
-    "symbol": "BLURUSDT",
-    "tf": "4h"
-  },
   "BOMEUSDT_1d_short__C6A-A_LOOSE": {
     "combo": "C6A-A",
     "dir": "short",
@@ -527,6 +519,22 @@
     "symbol": "JTOUSDT",
     "tf": "1d"
   },
+  "KAITOUSDT_4h_long__C5B-N_RELAXED": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-07T21:46:13.700228+00:00",
+    "symbol": "KAITOUSDT",
+    "tf": "4h"
+  },
+  "KAITOUSDT_4h_long__C6A-N_STRICT": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-07T21:46:13.093134+00:00",
+    "symbol": "KAITOUSDT",
+    "tf": "4h"
+  },
   "KAVAUSDT_4h_short__C5B-A_LOOSE": {
     "combo": "C5B-A",
     "dir": "short",
@@ -645,14 +653,6 @@
     "level": "RELAXED",
     "sent_at": "2026-12-05T17:05:59.295914+00:00",
     "symbol": "LINKUSDT",
-    "tf": "4h"
-  },
-  "MANTAUSDT_4h_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-11-30T07:59:08.165369+00:00",
-    "symbol": "MANTAUSDT",
     "tf": "4h"
   },
   "MARSCOINUSDT_1d_long__C6A-N_RELAXED": {

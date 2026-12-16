@@ -103,6 +103,14 @@
     "symbol": "CRCLBUSDT",
     "tf": "1d"
   },
+  "CRWVBUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-16T23:00:44.652033+00:00",
+    "symbol": "CRWVBUSDT",
+    "tf": "4h"
+  },
   "DASHUSDT_4h_short__C6A-A_STRICT": {
     "combo": "C6A-A",
     "dir": "short",

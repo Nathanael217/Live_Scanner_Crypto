@@ -191,6 +191,14 @@
     "symbol": "LAUSDT",
     "tf": "4h"
   },
+  "MONUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-17T20:30:55.620970+00:00",
+    "symbol": "MONUSDT",
+    "tf": "4h"
+  },
   "MOVRUSDT_4h_short__C5B-A_STRICT": {
     "combo": "C5B-A",
     "dir": "short",

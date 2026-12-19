@@ -159,6 +159,14 @@
     "symbol": "DUSKUSDT",
     "tf": "1d"
   },
+  "FRAXUSDT_4h_long__C5B-N_STRICT": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-19T19:45:42.617439+00:00",
+    "symbol": "FRAXUSDT",
+    "tf": "4h"
+  },
   "HEMIUSDT_4h_long__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "long",

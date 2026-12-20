@@ -247,22 +247,6 @@
     "symbol": "NMRUSDT",
     "tf": "1d"
   },
-  "ONDOUSDT_4h_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-13T13:12:51.744326+00:00",
-    "symbol": "ONDOUSDT",
-    "tf": "4h"
-  },
-  "ONDOUSDT_4h_short__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-13T13:12:52.316510+00:00",
-    "symbol": "ONDOUSDT",
-    "tf": "4h"
-  },
   "OPENUSDT_4h_long__C5B-N_LOOSE": {
     "combo": "C5B-N",
     "dir": "long",
@@ -357,6 +341,22 @@
     "level": "STRICT",
     "sent_at": "2026-12-20T04:47:13.326805+00:00",
     "symbol": "RESOLVUSDT",
+    "tf": "4h"
+  },
+  "SAPIENUSDT_4h_short__CT2_STRICT": {
+    "combo": "CT2",
+    "dir": "short",
+    "level": "STRICT",
+    "sent_at": "2026-12-20T19:57:48.461030+00:00",
+    "symbol": "SAPIENUSDT",
+    "tf": "4h"
+  },
+  "SAPIENUSDT_4h_short__CT3_LOOSE": {
+    "combo": "CT3",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-20T19:57:49.163681+00:00",
+    "symbol": "SAPIENUSDT",
     "tf": "4h"
   },
   "TAOUSDT_4h_long__C5B-N_RELAXED": {

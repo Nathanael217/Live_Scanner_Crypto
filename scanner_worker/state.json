@@ -359,6 +359,14 @@
     "symbol": "SAPIENUSDT",
     "tf": "4h"
   },
+  "STRKUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-20T23:24:30.694934+00:00",
+    "symbol": "STRKUSDT",
+    "tf": "4h"
+  },
   "TAOUSDT_4h_long__C5B-N_RELAXED": {
     "combo": "C5B-N",
     "dir": "long",

@@ -351,12 +351,12 @@
     "symbol": "PNUTUSDT",
     "tf": "4h"
   },
-  "QNTUSDT_4h_long__CT6_RELAXED": {
+  "RESOLVUSDT_4h_long__CT6_STRICT": {
     "combo": "CT6",
     "dir": "long",
-    "level": "RELAXED",
-    "sent_at": "2026-12-12T23:59:23.583243+00:00",
-    "symbol": "QNTUSDT",
+    "level": "STRICT",
+    "sent_at": "2026-12-20T04:47:13.326805+00:00",
+    "symbol": "RESOLVUSDT",
     "tf": "4h"
   },
   "TAOUSDT_4h_long__C5B-N_RELAXED": {
@@ -374,6 +374,14 @@
     "sent_at": "2026-12-18T05:06:24.315546+00:00",
     "symbol": "TUTUSDT",
     "tf": "1d"
+  },
+  "VETUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-20T04:47:14.015207+00:00",
+    "symbol": "VETUSDT",
+    "tf": "4h"
   },
   "VIRTUALUSDT_4h_long__C6A-N_RELAXED": {
     "combo": "C6A-N",

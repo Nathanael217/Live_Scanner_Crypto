@@ -239,6 +239,38 @@
     "symbol": "LINEAUSDT",
     "tf": "4h"
   },
+  "LITEBUSDT_4h_short__C5B-A_LOOSE": {
+    "combo": "C5B-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-22T19:12:11.782137+00:00",
+    "symbol": "LITEBUSDT",
+    "tf": "4h"
+  },
+  "LITEBUSDT_4h_short__C5B-N_LOOSE": {
+    "combo": "C5B-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-22T19:12:12.375954+00:00",
+    "symbol": "LITEBUSDT",
+    "tf": "4h"
+  },
+  "LITEBUSDT_4h_short__C6A-A_RELAXED": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-22T19:12:11.072783+00:00",
+    "symbol": "LITEBUSDT",
+    "tf": "4h"
+  },
+  "LITEBUSDT_4h_short__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-22T19:12:10.467321+00:00",
+    "symbol": "LITEBUSDT",
+    "tf": "4h"
+  },
   "MARSCOINUSDT_4h_short__C5B-A_STRICT": {
     "combo": "C5B-A",
     "dir": "short",

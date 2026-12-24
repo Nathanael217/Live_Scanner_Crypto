@@ -15,6 +15,14 @@
     "symbol": "ALLOUSDT",
     "tf": "4h"
   },
+  "ARBUSDT_4h_long__CT6_STRICT": {
+    "combo": "CT6",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-24T11:22:44.612471+00:00",
+    "symbol": "ARBUSDT",
+    "tf": "4h"
+  },
   "ARUSDT_4h_short__C6A-A_STRICT": {
     "combo": "C6A-A",
     "dir": "short",
@@ -61,14 +69,6 @@
     "level": "LOOSE",
     "sent_at": "2026-12-19T04:57:58.246399+00:00",
     "symbol": "BOMEUSDT",
-    "tf": "4h"
-  },
-  "CRWVBUSDT_4h_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-16T23:00:44.652033+00:00",
-    "symbol": "CRWVBUSDT",
     "tf": "4h"
   },
   "DODOUSDT_4h_short__C5B-A_STRICT": {
@@ -391,14 +391,6 @@
     "symbol": "ORDIUSDT",
     "tf": "4h"
   },
-  "PENDLEUSDT_4h_long__C5B-N_RELAXED": {
-    "combo": "C5B-N",
-    "dir": "long",
-    "level": "RELAXED",
-    "sent_at": "2026-12-17T05:40:19.011177+00:00",
-    "symbol": "PENDLEUSDT",
-    "tf": "4h"
-  },
   "QNTUSDT_4h_long__CT5_LOOSE": {
     "combo": "CT5",
     "dir": "long",
@@ -557,6 +549,14 @@
     "level": "RELAXED",
     "sent_at": "2026-12-23T18:57:16.511112+00:00",
     "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+    "tf": "4h"
+  },
+  "\u725b\u6765USDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-24T11:22:45.174403+00:00",
+    "symbol": "\u725b\u6765USDT",
     "tf": "4h"
   }
 }

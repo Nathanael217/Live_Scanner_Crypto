@@ -351,14 +351,6 @@
     "symbol": "NIGHTUSDT",
     "tf": "4h"
   },
-  "NMRUSDT_1d_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-18T05:06:23.830451+00:00",
-    "symbol": "NMRUSDT",
-    "tf": "1d"
-  },
   "ONDOUSDT_4h_short__C6A-A_LOOSE": {
     "combo": "C6A-A",
     "dir": "short",
@@ -415,11 +407,27 @@
     "symbol": "ORDIUSDT",
     "tf": "4h"
   },
+  "ORDIUSDT_4h_short__C6A-A_RELAXED": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-25T05:52:05.615878+00:00",
+    "symbol": "ORDIUSDT",
+    "tf": "4h"
+  },
   "ORDIUSDT_4h_short__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "short",
     "level": "LOOSE",
     "sent_at": "2026-12-19T22:57:28.262999+00:00",
+    "symbol": "ORDIUSDT",
+    "tf": "4h"
+  },
+  "ORDIUSDT_4h_short__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-25T05:52:04.981588+00:00",
     "symbol": "ORDIUSDT",
     "tf": "4h"
   },
@@ -510,14 +518,6 @@
     "sent_at": "2026-12-19T14:02:10.970539+00:00",
     "symbol": "TAOUSDT",
     "tf": "4h"
-  },
-  "TUTUSDT_1d_long__C6A-N_STRICT": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "STRICT",
-    "sent_at": "2026-12-18T05:06:24.315546+00:00",
-    "symbol": "TUTUSDT",
-    "tf": "1d"
   },
   "USARBUSDT_1d_long__C6A-N_LOOSE": {
     "combo": "C6A-N",

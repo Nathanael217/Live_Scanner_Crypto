@@ -511,6 +511,22 @@
     "symbol": "STRKUSDT",
     "tf": "4h"
   },
+  "SUPERUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-25T15:39:06.396004+00:00",
+    "symbol": "SUPERUSDT",
+    "tf": "4h"
+  },
+  "SUPERUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-25T15:39:05.689303+00:00",
+    "symbol": "SUPERUSDT",
+    "tf": "4h"
+  },
   "TAOUSDT_4h_long__C5B-N_RELAXED": {
     "combo": "C5B-N",
     "dir": "long",

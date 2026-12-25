@@ -271,14 +271,6 @@
     "symbol": "MARSCOINUSDT",
     "tf": "4h"
   },
-  "MONUSDT_4h_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-17T20:30:55.620970+00:00",
-    "symbol": "MONUSDT",
-    "tf": "4h"
-  },
   "MRVLBUSDT_4h_short__C5B-A_LOOSE": {
     "combo": "C5B-A",
     "dir": "short",
@@ -527,6 +519,14 @@
     "symbol": "TUTUSDT",
     "tf": "1d"
   },
+  "USARBUSDT_1d_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-25T00:05:36.847342+00:00",
+    "symbol": "USARBUSDT",
+    "tf": "1d"
+  },
   "USARBUSDT_4h_long__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "long",
@@ -590,6 +590,14 @@
     "sent_at": "2026-12-19T04:57:57.207388+00:00",
     "symbol": "XUSDUSDT",
     "tf": "1d"
+  },
+  "ZECUSDT_4h_long__C5B-N_STRICT": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-25T00:05:36.369341+00:00",
+    "symbol": "ZECUSDT",
+    "tf": "4h"
   },
   "ZILUSDT_4h_long__C6A-N_LOOSE": {
     "combo": "C6A-N",

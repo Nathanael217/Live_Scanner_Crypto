@@ -135,6 +135,14 @@
     "symbol": "FETUSDT",
     "tf": "1d"
   },
+  "FFUSDT_4h_short__CT3_RELAXED": {
+    "combo": "CT3",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-27T20:34:46.723266+00:00",
+    "symbol": "FFUSDT",
+    "tf": "4h"
+  },
   "GALAUSDT_4h_long__C5B-N_STRICT": {
     "combo": "C5B-N",
     "dir": "long",
@@ -373,22 +381,6 @@
     "level": "STRICT",
     "sent_at": "2026-12-27T05:30:52.450876+00:00",
     "symbol": "RWUSDUSDT",
-    "tf": "4h"
-  },
-  "SAPIENUSDT_4h_short__CT2_STRICT": {
-    "combo": "CT2",
-    "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-12-20T19:57:48.461030+00:00",
-    "symbol": "SAPIENUSDT",
-    "tf": "4h"
-  },
-  "SAPIENUSDT_4h_short__CT3_LOOSE": {
-    "combo": "CT3",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-20T19:57:49.163681+00:00",
-    "symbol": "SAPIENUSDT",
     "tf": "4h"
   },
   "SPYBUSDT_4h_short__C5B-A_LOOSE": {

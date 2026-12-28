@@ -87,53 +87,21 @@
     "symbol": "DASHUSDT",
     "tf": "4h"
   },
-  "DODOUSDT_4h_short__C5B-A_STRICT": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-12-21T05:20:19.845741+00:00",
-    "symbol": "DODOUSDT",
+  "EGLDUSDT_4h_long__CT5_LOOSE": {
+    "combo": "CT5",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-28T06:03:09.938213+00:00",
+    "symbol": "EGLDUSDT",
     "tf": "4h"
   },
-  "DODOUSDT_4h_short__C5B-N_STRICT": {
-    "combo": "C5B-N",
-    "dir": "short",
+  "EGLDUSDT_4h_long__CT7_STRICT": {
+    "combo": "CT7",
+    "dir": "long",
     "level": "STRICT",
-    "sent_at": "2026-12-21T05:20:20.462422+00:00",
-    "symbol": "DODOUSDT",
+    "sent_at": "2026-12-28T06:03:10.535042+00:00",
+    "symbol": "EGLDUSDT",
     "tf": "4h"
-  },
-  "FETUSDT_1d_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-21T05:20:18.578476+00:00",
-    "symbol": "FETUSDT",
-    "tf": "1d"
-  },
-  "FETUSDT_1d_short__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-21T05:20:19.206695+00:00",
-    "symbol": "FETUSDT",
-    "tf": "1d"
-  },
-  "FETUSDT_1d_short__C6A-A_RELAXED": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-21T05:20:17.957849+00:00",
-    "symbol": "FETUSDT",
-    "tf": "1d"
-  },
-  "FETUSDT_1d_short__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-21T05:20:16.936615+00:00",
-    "symbol": "FETUSDT",
-    "tf": "1d"
   },
   "FFUSDT_4h_short__CT3_RELAXED": {
     "combo": "CT3",
@@ -415,14 +383,6 @@
     "symbol": "SPYBUSDT",
     "tf": "4h"
   },
-  "STRKUSDT_4h_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-20T23:24:30.694934+00:00",
-    "symbol": "STRKUSDT",
-    "tf": "4h"
-  },
   "STRKUSDT_4h_long__C6A-N_RELAXED": {
     "combo": "C6A-N",
     "dir": "long",
@@ -501,6 +461,22 @@
     "level": "LOOSE",
     "sent_at": "2026-12-23T00:22:58.947106+00:00",
     "symbol": "ZILUSDT",
+    "tf": "4h"
+  },
+  "ZROUSDT_4h_short__CT2_LOOSE": {
+    "combo": "CT2",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-28T06:03:08.656414+00:00",
+    "symbol": "ZROUSDT",
+    "tf": "4h"
+  },
+  "ZROUSDT_4h_short__CT3_STRICT": {
+    "combo": "CT3",
+    "dir": "short",
+    "level": "STRICT",
+    "sent_at": "2026-12-28T06:03:09.226457+00:00",
+    "symbol": "ZROUSDT",
     "tf": "4h"
   },
   "\u5e01\u5b89\u4eba\u751fUSDT_4h_long__C6A-N_RELAXED": {

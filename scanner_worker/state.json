@@ -239,6 +239,14 @@
     "symbol": "ORDIUSDT",
     "tf": "4h"
   },
+  "PUMPUSDT_4h_long__C5B-N_STRICT": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-29T02:55:15.266758+00:00",
+    "symbol": "PUMPUSDT",
+    "tf": "4h"
+  },
   "QNTUSDT_4h_long__CT5_LOOSE": {
     "combo": "CT5",
     "dir": "long",

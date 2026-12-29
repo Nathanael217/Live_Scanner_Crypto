@@ -23,20 +23,12 @@
     "symbol": "ARBUSDT",
     "tf": "4h"
   },
-  "ARUSDT_4h_short__C6A-A_STRICT": {
-    "combo": "C6A-A",
+  "AVNTUSDT_4h_short__CT4_RELAXED": {
+    "combo": "CT4",
     "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-12-22T11:23:56.661383+00:00",
-    "symbol": "ARUSDT",
-    "tf": "4h"
-  },
-  "ARUSDT_4h_short__C6A-N_STRICT": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "STRICT",
-    "sent_at": "2026-12-22T11:23:56.171378+00:00",
-    "symbol": "ARUSDT",
+    "level": "RELAXED",
+    "sent_at": "2026-12-29T22:09:49.382185+00:00",
+    "symbol": "AVNTUSDT",
     "tf": "4h"
   },
   "BELUSDT_4h_short__C5B-A_RELAXED": {
@@ -151,54 +143,6 @@
     "symbol": "GPSUSDT",
     "tf": "1d"
   },
-  "IMXUSDT_4h_short__C6A-A_RELAXED": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-22T11:23:59.625959+00:00",
-    "symbol": "IMXUSDT",
-    "tf": "4h"
-  },
-  "IMXUSDT_4h_short__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-22T11:23:59.116212+00:00",
-    "symbol": "IMXUSDT",
-    "tf": "4h"
-  },
-  "LITEBUSDT_4h_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-22T19:12:11.782137+00:00",
-    "symbol": "LITEBUSDT",
-    "tf": "4h"
-  },
-  "LITEBUSDT_4h_short__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-22T19:12:12.375954+00:00",
-    "symbol": "LITEBUSDT",
-    "tf": "4h"
-  },
-  "LITEBUSDT_4h_short__C6A-A_RELAXED": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-22T19:12:11.072783+00:00",
-    "symbol": "LITEBUSDT",
-    "tf": "4h"
-  },
-  "LITEBUSDT_4h_short__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-22T19:12:10.467321+00:00",
-    "symbol": "LITEBUSDT",
-    "tf": "4h"
-  },
   "MRVLBUSDT_4h_short__C6A-A_LOOSE": {
     "combo": "C6A-A",
     "dir": "short",
@@ -263,38 +207,6 @@
     "symbol": "RWUSDUSDT",
     "tf": "4h"
   },
-  "SPYBUSDT_4h_short__C5B-A_LOOSE": {
-    "combo": "C5B-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-22T11:23:58.140482+00:00",
-    "symbol": "SPYBUSDT",
-    "tf": "4h"
-  },
-  "SPYBUSDT_4h_short__C5B-N_LOOSE": {
-    "combo": "C5B-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-22T11:23:58.633651+00:00",
-    "symbol": "SPYBUSDT",
-    "tf": "4h"
-  },
-  "SPYBUSDT_4h_short__C6A-A_LOOSE": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-22T11:23:57.637498+00:00",
-    "symbol": "SPYBUSDT",
-    "tf": "4h"
-  },
-  "SPYBUSDT_4h_short__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-22T11:23:57.144008+00:00",
-    "symbol": "SPYBUSDT",
-    "tf": "4h"
-  },
   "STRKUSDT_4h_long__C6A-N_RELAXED": {
     "combo": "C6A-N",
     "dir": "long",
@@ -335,28 +247,28 @@
     "symbol": "USARBUSDT",
     "tf": "4h"
   },
+  "USARBUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-29T22:09:50.353292+00:00",
+    "symbol": "USARBUSDT",
+    "tf": "4h"
+  },
+  "USARBUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-29T22:09:49.853691+00:00",
+    "symbol": "USARBUSDT",
+    "tf": "4h"
+  },
   "VETUSDT_4h_long__C5B-N_LOOSE": {
     "combo": "C5B-N",
     "dir": "long",
     "level": "LOOSE",
     "sent_at": "2026-12-24T18:39:55.013768+00:00",
     "symbol": "VETUSDT",
-    "tf": "4h"
-  },
-  "VIRTUALUSDT_4h_short__C6A-A_RELAXED": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-22T11:23:55.669753+00:00",
-    "symbol": "VIRTUALUSDT",
-    "tf": "4h"
-  },
-  "VIRTUALUSDT_4h_short__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-22T11:23:55.187355+00:00",
-    "symbol": "VIRTUALUSDT",
     "tf": "4h"
   },
   "ZECUSDT_4h_long__C5B-N_STRICT": {

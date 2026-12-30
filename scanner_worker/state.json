@@ -143,6 +143,14 @@
     "symbol": "MRVLBUSDT",
     "tf": "4h"
   },
+  "ORCAUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-30T15:59:44.673982+00:00",
+    "symbol": "ORCAUSDT",
+    "tf": "4h"
+  },
   "ORDIUSDT_4h_short__C6A-A_RELAXED": {
     "combo": "C6A-A",
     "dir": "short",

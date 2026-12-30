@@ -63,6 +63,22 @@
     "symbol": "BELUSDT",
     "tf": "4h"
   },
+  "BIGTIMEUSDT_4h_short__C5B-A_RELAXED": {
+    "combo": "C5B-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-30T22:00:18.936111+00:00",
+    "symbol": "BIGTIMEUSDT",
+    "tf": "4h"
+  },
+  "BIGTIMEUSDT_4h_short__C5B-N_RELAXED": {
+    "combo": "C5B-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2026-12-30T22:00:19.404483+00:00",
+    "symbol": "BIGTIMEUSDT",
+    "tf": "4h"
+  },
   "DASHUSDT_4h_long__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "long",
@@ -117,14 +133,6 @@
     "level": "RELAXED",
     "sent_at": "2026-12-28T18:55:11.488607+00:00",
     "symbol": "GIGGLEUSDT",
-    "tf": "4h"
-  },
-  "GOOGLBUSDT_4h_short__CT3_RELAXED": {
-    "combo": "CT3",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-23T18:57:15.857491+00:00",
-    "symbol": "GOOGLBUSDT",
     "tf": "4h"
   },
   "MRVLBUSDT_4h_short__C6A-A_LOOSE": {
@@ -231,14 +239,6 @@
     "symbol": "USARBUSDT",
     "tf": "1d"
   },
-  "USARBUSDT_4h_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-23T18:57:17.168099+00:00",
-    "symbol": "USARBUSDT",
-    "tf": "4h"
-  },
   "USARBUSDT_4h_short__C6A-A_LOOSE": {
     "combo": "C6A-A",
     "dir": "short",
@@ -260,6 +260,22 @@
     "dir": "long",
     "level": "LOOSE",
     "sent_at": "2026-12-24T18:39:55.013768+00:00",
+    "symbol": "VETUSDT",
+    "tf": "4h"
+  },
+  "VETUSDT_4h_short__CT1_STRICT": {
+    "combo": "CT1",
+    "dir": "short",
+    "level": "STRICT",
+    "sent_at": "2026-12-30T22:00:17.968192+00:00",
+    "symbol": "VETUSDT",
+    "tf": "4h"
+  },
+  "VETUSDT_4h_short__CT2_LOOSE": {
+    "combo": "CT2",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2026-12-30T22:00:18.433454+00:00",
     "symbol": "VETUSDT",
     "tf": "4h"
   },
@@ -301,14 +317,6 @@
     "level": "STRICT",
     "sent_at": "2026-12-28T06:03:09.226457+00:00",
     "symbol": "ZROUSDT",
-    "tf": "4h"
-  },
-  "\u5e01\u5b89\u4eba\u751fUSDT_4h_long__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "RELAXED",
-    "sent_at": "2026-12-23T18:57:16.511112+00:00",
-    "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
     "tf": "4h"
   },
   "\u725b\u6765USDT_4h_long__C6A-N_LOOSE": {

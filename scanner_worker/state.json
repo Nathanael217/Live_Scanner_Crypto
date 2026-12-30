@@ -63,14 +63,6 @@
     "symbol": "BELUSDT",
     "tf": "4h"
   },
-  "BNCBUSDT_1d_long__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "RELAXED",
-    "sent_at": "2026-12-23T00:22:57.305575+00:00",
-    "symbol": "BNCBUSDT",
-    "tf": "1d"
-  },
   "DASHUSDT_4h_long__C6A-N_LOOSE": {
     "combo": "C6A-N",
     "dir": "long",
@@ -135,14 +127,6 @@
     "symbol": "GOOGLBUSDT",
     "tf": "4h"
   },
-  "GPSUSDT_1d_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-23T00:22:58.401874+00:00",
-    "symbol": "GPSUSDT",
-    "tf": "1d"
-  },
   "MRVLBUSDT_4h_short__C6A-A_LOOSE": {
     "combo": "C6A-A",
     "dir": "short",
@@ -157,14 +141,6 @@
     "level": "LOOSE",
     "sent_at": "2026-12-24T18:39:53.945337+00:00",
     "symbol": "MRVLBUSDT",
-    "tf": "4h"
-  },
-  "NIGHTUSDT_4h_long__CT7_STRICT": {
-    "combo": "CT7",
-    "dir": "long",
-    "level": "STRICT",
-    "sent_at": "2026-12-23T00:22:57.844423+00:00",
-    "symbol": "NIGHTUSDT",
     "tf": "4h"
   },
   "ORDIUSDT_4h_short__C6A-A_RELAXED": {
@@ -183,20 +159,28 @@
     "symbol": "ORDIUSDT",
     "tf": "4h"
   },
+  "PAXGUSDT_1d_short__C6A-A_STRICT": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "STRICT",
+    "sent_at": "2026-12-30T06:01:47.679656+00:00",
+    "symbol": "PAXGUSDT",
+    "tf": "1d"
+  },
+  "PAXGUSDT_1d_short__C6A-N_STRICT": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "STRICT",
+    "sent_at": "2026-12-30T06:01:46.989981+00:00",
+    "symbol": "PAXGUSDT",
+    "tf": "1d"
+  },
   "PUMPUSDT_4h_long__C5B-N_STRICT": {
     "combo": "C5B-N",
     "dir": "long",
     "level": "STRICT",
     "sent_at": "2026-12-29T02:55:15.266758+00:00",
     "symbol": "PUMPUSDT",
-    "tf": "4h"
-  },
-  "QNTUSDT_4h_long__CT5_LOOSE": {
-    "combo": "CT5",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-23T00:22:56.770361+00:00",
-    "symbol": "QNTUSDT",
     "tf": "4h"
   },
   "RWUSDUSDT_4h_short__CT4_STRICT": {
@@ -271,20 +255,28 @@
     "symbol": "VETUSDT",
     "tf": "4h"
   },
+  "WINUSDT_1d_long__C5B-N_LOOSE": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-30T06:01:49.085381+00:00",
+    "symbol": "WINUSDT",
+    "tf": "1d"
+  },
+  "WINUSDT_1d_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-30T06:01:48.368613+00:00",
+    "symbol": "WINUSDT",
+    "tf": "1d"
+  },
   "ZECUSDT_4h_long__C5B-N_STRICT": {
     "combo": "C5B-N",
     "dir": "long",
     "level": "STRICT",
     "sent_at": "2026-12-25T00:05:36.369341+00:00",
     "symbol": "ZECUSDT",
-    "tf": "4h"
-  },
-  "ZILUSDT_4h_long__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "long",
-    "level": "LOOSE",
-    "sent_at": "2026-12-23T00:22:58.947106+00:00",
-    "symbol": "ZILUSDT",
     "tf": "4h"
   },
   "ZROUSDT_4h_short__CT2_LOOSE": {

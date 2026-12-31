@@ -31,6 +31,30 @@
     "symbol": "AVNTUSDT",
     "tf": "4h"
   },
+  "BANANAS31USDT_4h_long__CT5_STRICT": {
+    "combo": "CT5",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-31T06:02:34.256824+00:00",
+    "symbol": "BANANAS31USDT",
+    "tf": "4h"
+  },
+  "BANANAS31USDT_4h_long__CT6_LOOSE": {
+    "combo": "CT6",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-31T06:02:34.846679+00:00",
+    "symbol": "BANANAS31USDT",
+    "tf": "4h"
+  },
+  "BANANAS31USDT_4h_long__CT7_RELAXED": {
+    "combo": "CT7",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-31T06:02:35.334559+00:00",
+    "symbol": "BANANAS31USDT",
+    "tf": "4h"
+  },
   "BELUSDT_4h_short__C5B-A_RELAXED": {
     "combo": "C5B-A",
     "dir": "short",
@@ -191,11 +215,43 @@
     "symbol": "PAXGUSDT",
     "tf": "1d"
   },
+  "PAXGUSDT_4h_long__C6A-N_STRICT": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "STRICT",
+    "sent_at": "2026-12-31T06:02:32.816857+00:00",
+    "symbol": "PAXGUSDT",
+    "tf": "4h"
+  },
+  "POLUSDT_1d_long__C5B-N_RELAXED": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-31T06:02:33.282119+00:00",
+    "symbol": "POLUSDT",
+    "tf": "1d"
+  },
+  "PUMPUSDT_4h_long__C5B-N_RELAXED": {
+    "combo": "C5B-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-31T06:02:31.857947+00:00",
+    "symbol": "PUMPUSDT",
+    "tf": "4h"
+  },
   "PUMPUSDT_4h_long__C5B-N_STRICT": {
     "combo": "C5B-N",
     "dir": "long",
     "level": "STRICT",
     "sent_at": "2026-12-29T02:55:15.266758+00:00",
+    "symbol": "PUMPUSDT",
+    "tf": "4h"
+  },
+  "PUMPUSDT_4h_long__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-31T06:02:31.411009+00:00",
     "symbol": "PUMPUSDT",
     "tf": "4h"
   },
@@ -294,6 +350,22 @@
     "sent_at": "2026-12-30T06:01:48.368613+00:00",
     "symbol": "WINUSDT",
     "tf": "1d"
+  },
+  "WINUSDT_4h_long__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2026-12-31T06:02:33.746834+00:00",
+    "symbol": "WINUSDT",
+    "tf": "4h"
+  },
+  "XAUTUSDT_4h_long__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2026-12-31T06:02:32.358962+00:00",
+    "symbol": "XAUTUSDT",
+    "tf": "4h"
   },
   "ZECUSDT_4h_long__C5B-N_STRICT": {
     "combo": "C5B-N",

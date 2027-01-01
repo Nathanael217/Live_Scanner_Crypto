@@ -255,6 +255,22 @@
     "symbol": "PUMPUSDT",
     "tf": "4h"
   },
+  "QNTUSDT_4h_long__CT6_RELAXED": {
+    "combo": "CT6",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2027-01-01T22:10:12.030055+00:00",
+    "symbol": "QNTUSDT",
+    "tf": "4h"
+  },
+  "QNTUSDT_4h_long__CT7_LOOSE": {
+    "combo": "CT7",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2027-01-01T22:10:13.942266+00:00",
+    "symbol": "QNTUSDT",
+    "tf": "4h"
+  },
   "RWUSDUSDT_4h_short__CT4_STRICT": {
     "combo": "CT4",
     "dir": "short",
@@ -263,20 +279,12 @@
     "symbol": "RWUSDUSDT",
     "tf": "4h"
   },
-  "SUPERUSDT_4h_short__C6A-A_LOOSE": {
-    "combo": "C6A-A",
+  "TLMUSDT_4h_short__CT3_LOOSE": {
+    "combo": "CT3",
     "dir": "short",
     "level": "LOOSE",
-    "sent_at": "2026-12-25T15:39:06.396004+00:00",
-    "symbol": "SUPERUSDT",
-    "tf": "4h"
-  },
-  "SUPERUSDT_4h_short__C6A-N_LOOSE": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "LOOSE",
-    "sent_at": "2026-12-25T15:39:05.689303+00:00",
-    "symbol": "SUPERUSDT",
+    "sent_at": "2027-01-01T22:10:14.670543+00:00",
+    "symbol": "TLMUSDT",
     "tf": "4h"
   },
   "USARBUSDT_4h_short__C6A-A_LOOSE": {

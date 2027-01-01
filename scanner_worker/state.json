@@ -71,6 +71,14 @@
     "symbol": "BFUSDUSDT",
     "tf": "4h"
   },
+  "BICOUSDT_4h_long__CT5_RELAXED": {
+    "combo": "CT5",
+    "dir": "long",
+    "level": "RELAXED",
+    "sent_at": "2027-01-01T12:38:50.128225+00:00",
+    "symbol": "BICOUSDT",
+    "tf": "4h"
+  },
   "BIGTIMEUSDT_4h_short__C5B-A_RELAXED": {
     "combo": "C5B-A",
     "dir": "short",
@@ -189,22 +197,6 @@
     "level": "LOOSE",
     "sent_at": "2026-12-30T15:59:44.673982+00:00",
     "symbol": "ORCAUSDT",
-    "tf": "4h"
-  },
-  "ORDIUSDT_4h_short__C6A-A_RELAXED": {
-    "combo": "C6A-A",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-25T05:52:05.615878+00:00",
-    "symbol": "ORDIUSDT",
-    "tf": "4h"
-  },
-  "ORDIUSDT_4h_short__C6A-N_RELAXED": {
-    "combo": "C6A-N",
-    "dir": "short",
-    "level": "RELAXED",
-    "sent_at": "2026-12-25T05:52:04.981588+00:00",
-    "symbol": "ORDIUSDT",
     "tf": "4h"
   },
   "PAXGUSDT_1d_short__C6A-A_STRICT": {

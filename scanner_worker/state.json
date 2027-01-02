@@ -223,6 +223,22 @@
     "symbol": "PAXGUSDT",
     "tf": "4h"
   },
+  "PHAUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T05:54:41.059958+00:00",
+    "symbol": "PHAUSDT",
+    "tf": "4h"
+  },
+  "PHAUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T05:54:40.399474+00:00",
+    "symbol": "PHAUSDT",
+    "tf": "4h"
+  },
   "POLUSDT_1d_long__C5B-N_RELAXED": {
     "combo": "C5B-N",
     "dir": "long",
@@ -279,12 +295,44 @@
     "symbol": "RWUSDUSDT",
     "tf": "4h"
   },
+  "SAHARAUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T05:54:43.654182+00:00",
+    "symbol": "SAHARAUSDT",
+    "tf": "4h"
+  },
+  "SAHARAUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T05:54:43.008611+00:00",
+    "symbol": "SAHARAUSDT",
+    "tf": "4h"
+  },
   "TLMUSDT_4h_short__CT3_LOOSE": {
     "combo": "CT3",
     "dir": "short",
     "level": "LOOSE",
     "sent_at": "2027-01-01T22:10:14.670543+00:00",
     "symbol": "TLMUSDT",
+    "tf": "4h"
+  },
+  "UNIUSDT_4h_short__C6A-A_RELAXED": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2027-01-02T05:54:39.763224+00:00",
+    "symbol": "UNIUSDT",
+    "tf": "4h"
+  },
+  "UNIUSDT_4h_short__C6A-N_RELAXED": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "RELAXED",
+    "sent_at": "2027-01-02T05:54:39.127340+00:00",
+    "symbol": "UNIUSDT",
     "tf": "4h"
   },
   "USARBUSDT_4h_short__C6A-A_LOOSE": {
@@ -301,6 +349,22 @@
     "level": "LOOSE",
     "sent_at": "2026-12-29T22:09:49.853691+00:00",
     "symbol": "USARBUSDT",
+    "tf": "4h"
+  },
+  "VETUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T05:54:42.366215+00:00",
+    "symbol": "VETUSDT",
+    "tf": "4h"
+  },
+  "VETUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T05:54:41.711702+00:00",
+    "symbol": "VETUSDT",
     "tf": "4h"
   },
   "VETUSDT_4h_short__CT1_STRICT": {

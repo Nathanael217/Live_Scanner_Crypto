@@ -1,4 +1,28 @@
 {
+  "ALLOUSDT_4h_long__CT6_LOOSE": {
+    "combo": "CT6",
+    "dir": "long",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T15:16:33.073642+00:00",
+    "symbol": "ALLOUSDT",
+    "tf": "4h"
+  },
+  "AVNTUSDT_4h_short__C6A-A_LOOSE": {
+    "combo": "C6A-A",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T15:16:32.539560+00:00",
+    "symbol": "AVNTUSDT",
+    "tf": "4h"
+  },
+  "AVNTUSDT_4h_short__C6A-N_LOOSE": {
+    "combo": "C6A-N",
+    "dir": "short",
+    "level": "LOOSE",
+    "sent_at": "2027-01-02T15:16:32.043598+00:00",
+    "symbol": "AVNTUSDT",
+    "tf": "4h"
+  },
   "AVNTUSDT_4h_short__CT4_RELAXED": {
     "combo": "CT4",
     "dir": "short",
